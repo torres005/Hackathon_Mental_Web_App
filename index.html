@@ -1,0 +1,24 @@
+
+<!DOCTYPE html><html><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>MindMate</title><link rel='stylesheet' href='style.css'></head>
+<body><div class='container'>
+<h1>🧠 MindMate</h1>
+<h2>Mood Check-In</h2>
+<select id='mood'><option>Happy</option><option>Calm</option><option>Neutral</option><option>Stressed</option><option>Anxious</option></select>
+<h2>Daily Tracker</h2>
+<input id='study' type='number' placeholder='Study hours'>
+<input id='sleep' type='number' placeholder='Sleep hours'>
+<input id='energy' type='number' placeholder='Energy level (1-10)'>
+<h2>Stress Trigger</h2>
+<select id='trigger'><option>Exam Pressure</option><option>Low Scores</option><option>Family Expectations</option><option>Comparison With Peers</option><option>Result Anxiety</option></select>
+<h2>Reflection</h2>
+<textarea id='journal'></textarea>
+<button onclick='saveData()'>Analyze Wellness</button>
+<div id='result'></div>
+<h2>Stress Relief Game</h2>
+<button onclick='startGame()'>Play</button><div id='game'></div>
+<h2>Helpline</h2>
+<a href='tel:18005990019'>📞 Call KIRAN 1800-599-0019</a>
+<h2>Breathing Exercise</h2>
+<button onclick='breathing()'>Start</button><p id='breath'></p>
+<script src='script.js'></script></div></body></html>

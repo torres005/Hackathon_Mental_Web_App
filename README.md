@@ -1,0 +1,1 @@
+# MindMate\nDeploy on GitHub Pages.
